@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Akash — Articles & Notes</title>
+  <title>Akash -- Articles & Notes</title>
   <meta name="description" content="Personal blog to publish articles about data analytics, projects, and learning notes." />
   <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -21,7 +21,7 @@
       <a href="#/" class="flex items-center gap-3">
         <div class="w-10 h-10 flex items-center justify-center rounded-md bg-pink-500 text-white font-bold">AR</div>
         <div class="hidden sm:block">
-          <h1 class="text-lg font-bold">Akash — Articles</h1>
+          <h1 class="text-lg font-bold">Akash -- Articles</h1>
           <p class="text-xs text-slate-500">Data, dashboards & notes</p>
         </div>
       </a>
@@ -34,7 +34,7 @@
     <div id="app"></div>
   </main>  <footer class="border-t bg-white">
     <div class="container mx-auto px-6 py-6 text-sm text-slate-600 flex flex-col sm:flex-row justify-between items-center gap-3">
-      <div>© <span id="year"></span> Akash — Built with ❤️</div>
+      <div>© <span id="year"></span> Akash -- Built with ❤️</div>
       <div class="flex items-center gap-3">
         <a href="#/rss" class="hover:underline">RSS</a>
         <a href="#/privacy" class="hover:underline">Privacy</a>
@@ -78,34 +78,169 @@
   </template>  <template id="about-template">
     <section class="bg-white p-8 rounded-lg shadow-sm max-width-article mx-auto prose">
       <h2>About Akash</h2>
-      <p>Hi — I'm Akash. I write about data analytics, dashboards, and projects. This site is a simple static blog you can edit and deploy anywhere.</p>
-      <p>Contact: <a href="mailto:akash@example.com">akash@example.com</a></p>
+      <p>Hi -- I'm Akash. I write about data analytics, dashboards, and projects. This site is a simple static blog you can edit and deploy anywhere.</p>
+      <p>Contact: <a href="mailto:vadlamudirenusai@gmail..com">vadlamudirenusai@gmail.com</a></p>
     </section>
   </template>  <script>
     const sampleArticles = [
       {
-        id: 'how-to-pbi-palette',
-        title: 'Power BI: Pink dashboard color palette',
+        id: 'microsoft-excel-ideas',
+        title: 'Microsoft Excel',
         date: '2025-10-02',
-        tags: ['powerbi','visualization','colors'],
-        excerpt: 'A simple guide to choose and apply a pink color palette for a dashboard in Power BI, including accessible contrasts and HEX values.',
-        contentMarkdown: `### Why color matters\n\nColors guide attention and convey meaning. Here is a starter palette:\n\n- Primary: #ec4899\n- Accent: #f472b6\n- Background: #fff7fb\n\nUse contrast-checking tools to ensure readability.`
-      },
-      {
-        id: 'sql-practice-ideas',
-        title: 'SQL practice questions to level up',
-        date: '2025-09-30',
-        tags: ['sql','practice','learning'],
-        excerpt: 'A set of practice questions and datasets to build your SQL skills — joins, window functions, grouping, and analytics exercises.',
-        contentMarkdown: `Start with these challenge types:\n\n1. Filtering and aggregates\n2. Window functions\n3. Complex joins\n\nExample: Find employees in the top 10% of salary per department.`
-      },
-      {
-        id: 'create-portfolio',
-        title: 'How I built my portfolio website',
-        date: '2025-10-01',
-        tags: ['portfolio','web','projects'],
-        excerpt: 'Step-by-step notes on creating a personal portfolio website — structure, sections, and deployment tips.',
-        contentMarkdown: `Sections to include:\n- Hero\n- Projects\n- Blog/Articles\n- Contact\n\nDeploy to GitHub Pages or Vercel for free hosting.`
+        tags: ['Excel','Basics','Intro'],
+        excerpt:'Microsoft Excel is a powerful spreadsheet tool used to organize, analyze, and visualize data through formulas, charts, and tables. It helps users perform calculations, create reports, and make data-driven decisions easily.',
+        contentMarkdown: `Basic Concepts in Microsoft Excel
+
+🟩 1. Excel Interface
+
+Workbook: The entire Excel file (e.g., sales_data.xlsx).
+
+Worksheet (Sheet): A single page in the workbook (e.g., Sheet1, Sheet2).
+
+Cell: The intersection of a row and a column (e.g., A1).
+
+Range: A group of cells (e.g., A1:B10).
+
+
+
+🟦 2. Data Entry & Formatting
+
+Enter numbers, text, or dates into cells.
+
+Use AutoFill to copy patterns (drag corner of a cell).
+
+Formatting tools:
+
+Font, color, and borders
+
+Number formats (Currency, Date, Percentage)
+
+Alignment (Center, Left, Right)
+
+
+Conditional Formatting: Highlights cells automatically based on rules.
+
+
+
+
+🟨 3. Basic Formulas & Functions
+
+Every formula starts with =
+
+Basic operators:
+
++ Addition
+
+- Subtraction
+
+* Multiplication
+
+/ Division
+
+^ Power
+
+
+Common functions:
+
+=SUM(A1:A10) → Adds numbers
+
+=AVERAGE(A1:A10) → Finds average
+
+=MIN(A1:A10) / =MAX(A1:A10) → Smallest/largest value
+
+=COUNT(A1:A10) → Counts numbers
+
+=IF(condition, value_if_true, value_if_false) → Logic test
+
+
+
+
+🟧 4. Cell Referencing
+
+Relative: A1 → Changes when copied.
+
+Absolute: $A$1 → Fixed cell reference.
+
+Mixed: $A1 or A$1 → One part fixed.
+
+
+
+🟪 5. Data Sorting & Filtering
+
+Sort: Arrange data (A→Z or Z→A).
+
+Filter: Show only rows that meet specific conditions (e.g., filter by region = "South").
+
+
+
+🟫 6. Charts & Visualization
+
+Create visuals using Insert → Charts:
+
+Column / Bar chart
+
+Line chart
+
+Pie chart
+
+Combo chart
+
+
+Use Recommended Charts to preview the best chart for your data.
+
+
+
+⚙️ 7. Data Tools
+
+Remove Duplicates
+
+Data Validation (e.g., dropdown list)
+
+Text to Columns (split one column into many)
+
+Flash Fill (automatically fills patterns)
+
+Sort & Filter (for better analysis)
+
+
+
+🧮 8. PivotTables
+
+Summarize and analyze large datasets.
+
+Drag fields to Rows, Columns, Values, and Filters.
+
+Example: Analyze total sales by region or product.
+
+
+
+
+📊 9. Basic Data Analysis
+
+Subtotal
+
+Descriptive Statistics (via Data Analysis Toolpak)
+
+Lookup functions:
+
+=VLOOKUP()
+
+=HLOOKUP()
+
+=INDEX() + =MATCH()
+
+=XLOOKUP() (modern replacement)
+
+
+
+
+💾 10. File Management & Sharing
+
+Save as .xlsx (regular), .csv (plain text data), or .xlsm (macro-enabled).
+
+Share via OneDrive or email.
+
+Use Protect Sheet/Workbook for data security.`
       }
     ];
 
